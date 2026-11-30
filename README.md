@@ -12,7 +12,7 @@ AI 최신 기술 트렌드를 추적하고, 직접 써 보고 실험한 결과�
 | Notes | 개념을 내 말로 정리한 글 | `src/content/notes/` |
 | Lab | 직접 써 본 실험 기록 | `src/content/lab/` |
 
-실험 코드는 `experiments/` 에 둡니다. 운영 방식은 사이트의 [이 사이트를 운영하는 방식](https://hrtar0305.github.io/Frontier-Lab/notes/how-this-site-works/) 에 적혀 있습니다.
+실험 코드는 `experiments/` 에 둡니다. 진행 단계와 지금 상태, 다음에 할 일은 [ROADMAP.md](ROADMAP.md) 에 있습니다. 운영 방식은 사이트의 [이 사이트를 운영하는 방식](https://hrtar0305.github.io/Frontier-Lab/notes/how-this-site-works/) 에 적혀 있습니다.
 
 ## 글 쓰기
 
